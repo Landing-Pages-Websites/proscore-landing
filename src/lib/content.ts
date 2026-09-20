@@ -21,7 +21,7 @@ export const CURRENT_YEAR = new Date().getFullYear();
 // ─── Hero ───
 export const HERO = {
   kicker: "Get Compliant. Faster.",
-  h1: "Prevailing-wage and apprenticeship compliance software for complex projects.",
+  h1: "Prevailing-wage, certified payroll, and apprenticeship compliance software for IRA, OBBB, and Davis-Bacon projects.",
   subhead:
     "ProScore helps contractors, EPCs, and developers manage and document prevailing-wage and apprenticeship requirements across IRA, OBBB, and Davis-Bacon projects. Book a free assessment with a ProScore compliance specialist to see exactly where your projects stand.",
   chips: [
