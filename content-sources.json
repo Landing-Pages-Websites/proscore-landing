@@ -97,6 +97,10 @@
   "images_removed": [
     { "file": "public/images/rail-helmet.jpg", "reason": "Optional accent per build spec; did not earn a distinct semantic slot, so deleted rather than shipped unused." }
   ],
+  "copy_changes": [
+    { "field": "HERO.kicker", "from": "Get Compliant. Faster.", "to": "Free assessment + platform demo", "authority": "https://admin.gomega.ai/tasks/90962ee9-d628-4a2f-af37-0cdadf889947 (parent ad-health comment beb8267a-b17d-47f8-bff7-7c8e714b8159)" },
+    { "field": "HERO.subhead (final sentence)", "from": "Book a free assessment with a ProScore compliance specialist to see exactly where your projects stand.", "to": "Book a free assessment: a ProScore specialist walks you through the platform on your own projects and shows exactly where your prevailing wage and apprenticeship records stand.", "authority": "https://admin.gomega.ai/tasks/90962ee9-d628-4a2f-af37-0cdadf889947 (parent ad-health comment beb8267a-b17d-47f8-bff7-7c8e714b8159)" }
+  ],
   "tracking": {
     "siteKey": "9qirwolo309v37wn",
     "siteId": "0b9272f3-f341-4d84-952e-0f4927d4eb89",
